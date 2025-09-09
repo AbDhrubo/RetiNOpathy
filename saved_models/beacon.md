@@ -1,0 +1,1 @@
+## You can save model checkpoints in this directory. Our final model weights can be found [here](https://www.kaggle.com/models/abdhrubo/retinopathy).

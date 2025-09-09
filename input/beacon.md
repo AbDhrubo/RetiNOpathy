@@ -1,0 +1,1 @@
+## Unzip the [dataset](https://www.kaggle.com/datasets/ascanipek/eyepacs-aptos-messidor-diabetic-retinopathy) in this directory.
