@@ -16,12 +16,14 @@ We preprocess the images, apply augmentations, train a deep neural network, and 
 ---
 
 ## 📂 Project Structure
+```
 ├── retiNopathy.ipynb # Main Jupyter notebook
 ├── input/ # Dataset (not included here)
 ├── saved_models/ # Saved model checkpoints
 ├── model.weights.h5 # Latest saved weights
 ├── history.json # Last training statistics
 └── README.md # Project documentation
+```
 
 ---
 
@@ -40,15 +42,18 @@ pip install -r requirements.txt`
 - Download the Combined Augmented Dataset from [here](https://www.kaggle.com/datasets/ascanipek/eyepacs-aptos-messidor-diabetic-retinopathy).
 - Unzip it in the input directory. 
 - It should look something like this once you're done:
+```
 ├── input/ 
 │   ├── eyepacs-aptos-messidor-diabetic-retinopathy/
 │   │   ├── augmented_resized_V2/
 │   │   ├── dr_unified_v2/
+```
 
 ### 4. Initialize the base model
 - Download the [DenseNet Weight](https://www.kaggle.com/datasets/xhlulu/densenet-keras) Model as `.zip` file.
 - Unzip it in the `input/` directory.
 - Project structure after this operation:
+```
 ├── input/ 
 │   ├── eyepacs-aptos-messidor-diabetic-retinopathy/
 │   │   ├── augmented_resized_V2/
@@ -59,6 +64,7 @@ pip install -r requirements.txt`
 │   │   ├── .
 │   │   ├── .
 │   │   ├── DenseNet-BC-169-32-no-top.h5
+```
 
 ### 5. Run the notebook
 - Open retiNopathy.ipynb and execute step by step.
